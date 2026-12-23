@@ -1,0 +1,219 @@
+
+/* Основные настройки */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #101510;
+    color: #e5eee7;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Шапка сайта */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    border-bottom: 1px solid #29352c;
+}
+
+.logo {
+    color: #54f59a;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: white;
+}
+
+nav a {
+    color: #e5eee7;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+nav a:hover {
+    color: #54f59a;
+}
+
+/* Главный экран */
+
+.hero {
+    min-height: 500px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding: 70px 8%;
+}
+
+.hero-text {
+    max-width: 600px;
+}
+
+.subtitle {
+    color: #54f59a;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 56px;
+    line-height: 1.15;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    color: #54f59a;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.hero-text > p:not(.subtitle) {
+    color: #aab9ad;
+    margin-bottom: 30px;
+}
+
+.button {
+    display: inline-block;
+    background: #54f59a;
+    color: #101510;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.button:hover {
+    background: #35d77e;
+}
+
+/* Аватар */
+
+.avatar {
+    width: 260px;
+    height: 260px;
+    flex-shrink: 0;
+}
+
+.avatar img {
+    width: 100%;
+    height: 100%;
+}
+
+/* Общие секции */
+
+.section {
+    padding: 70px 8%;
+    border-top: 1px solid #29352c;
+}
+
+.section h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.section > p:not(.subtitle) {
+    color: #aab9ad;
+    max-width: 800px;
+    margin-bottom: 15px;
+}
+
+/* Карточки интересов */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: #19231b;
+    border: 1px solid #293d30;
+    border-radius: 8px;
+    padding: 25px;
+}
+
+.card h3 {
+    color: #54f59a;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #aab9ad;
+    font-size: 14px;
+}
+
+/* Направления развития */
+
+.goals {
+    margin-top: 25px;
+}
+
+.goals p {
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    background: #19231b;
+    border-left: 3px solid #54f59a;
+}
+
+/* Подвал */
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 25px 8%;
+    background: #19231b;
+    color: #aab9ad;
+    font-size: 13px;
+}
+
+/* Адаптация для смартфонов */
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 8px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 42px;
+    }
+
+    .avatar {
+        width: 180px;
+        height: 180px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+}
